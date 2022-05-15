@@ -16,7 +16,7 @@ We build trust among our team mates, which helps in overall increase of our self
 
 
 NEED STATEMENT:
-Simple tasks such as lifting objects or moving them do not require a lot of thought processes. Therefore, using human workers on these tasks can be wasteful, as the workforce can be used for other tasks that require higher mental abilities.
+Some industry is in need of pick and place bot for simple tasks which can replace human workers task and be helpful as certain workforce requires higher mental abilities.
 
 INTRODUCTION:
 Robots have revolutionized the manufacturing process, providing an efficient and cost-effective means to keep humans from having to perform unsafe and repetitive tasks that can cause strain injuries. Pick and place applications are one of the most common places within the assembly process where automation and robots are utilized. Mainly they are used for assembling, packaging, bin picking, inspecting, and picking and placing products. While this means factories can easily source suitable pick and place robot models, choosing the right one for a specific applications takes some investigation.
