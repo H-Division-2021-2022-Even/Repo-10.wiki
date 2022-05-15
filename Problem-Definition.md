@@ -57,7 +57,8 @@
 |3|It should place 6 items/min|
 |4|It covers a distance of 20cm|
 |5|The bot should be completed within 2 months|
-|6|Robotic arm length should be around 20cm|
+|6|Weight of machine is within 1.5kg|
+|7|Robotic arm length should be around 20cm|
 
 
 
