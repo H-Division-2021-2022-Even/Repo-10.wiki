@@ -1,7 +1,7 @@
 # PICK AND PLACE BOT
-1.Need Statement: Some industry, supermarket is in need of pick and place bot for simple tasks which can replace human workers task and be helpful as certain workforce requires higher mental abilities.
+_1.Need Statement: Some industry, supermarket is in need of pick and place bot for simple tasks which can replace human workers task and be helpful as certain workforce requires higher mental abilities._
 
-2.Designers:Ananya, Meghana, Naveenkumar, Prajwal
+_2.Designers:Ananya, Meghana, Naveenkumar, Prajwal_
 
 
 |Sl.No |Questions |Answers |Objective/Function/Constraint|
@@ -65,7 +65,7 @@
 
 
 ## Problem Definition
-Designing a pick and place robot of 15cm in length,10cm in width,20cm in height. The model should be aesthetic and durable and place 6items/objects per minute. It should have a rechargeable battery which can work for 2 hours for single charge and also alert the user when the battery is low.It should work on computer based program which robotic moving parts should follow. The total weight of model should be within 1.5kgs with robotic arm length 20cm which rotates by 180 degree angle. The robot should be mat-black in color with bearing load capacity of 500gram.This pick and place robot which has rotational has to be delivered within 2 months and the cost should not exceed Rs.15000.
+_Designing a pick and place robot of 15cm in length,10cm in width,20cm in height. The model should be aesthetic and durable and place 6items/objects per minute. It should have a rechargeable battery which can work for 2 hours for single charge and also alert the user when the battery is low.It should work on computer based program which robotic moving parts should follow. The total weight of model should be within 1.5kgs with robotic arm length 20cm which rotates by 180 degree angle. The robot should be mat-black in color with bearing load capacity of 500gram.This pick and place robot which has rotational has to be delivered within 2 months and the cost should not exceed Rs.15000._
 
 
 
