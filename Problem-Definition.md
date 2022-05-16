@@ -6,7 +6,7 @@ _2.Designers:Ananya, Meghana, Naveenkumar, Prajwal_
 
 |Sl.No |Questions |Answers |Objective/Function/Constraint|
 |------|----------|--------|-----------------------------|
-|1|What should be the budget of bot?|Cost shouldn't exceed Rs.10000.|Constraint|
+|1|What should be the budget of bot?|Cost shouldn't exceed Rs.2000.|Constraint|
 |2|What should be the dimensions of the bot?|It should be of 15cm length,10cm width,20cm height.|Constraint|
 |3|What picking speed does the robot have?|It should place 6 items/min.|Constraint|
 |4|Who should access the robot?|Since it is computerized, companies can easily access.|Objective|
@@ -52,7 +52,7 @@ _2.Designers:Ananya, Meghana, Naveenkumar, Prajwal_
 ## Constrains
 |Sl.No|Constraints|
 |-----|-----------|
-|1|The Cost shouldn't exceed Rs.10000|
+|1|The Cost shouldn't exceed Rs.2000|
 |2|The model should be of 15cm in length,10cm in width,20cm in height|
 |3|It should place 6 items/min|
 |4|It covers a distance of 20cm|
@@ -65,7 +65,7 @@ _2.Designers:Ananya, Meghana, Naveenkumar, Prajwal_
 
 
 ## Problem Definition
-_Designing a pick and place robot of 15cm in length,10cm in width,20cm in height. The model should be aesthetic and durable and place 6items/objects per minute. It should have a rechargeable battery which can work for 2 hours for single charge and also alert the user when the battery is low.It should work on computer based program which robotic moving parts should follow. The total weight of model should be within 1.5kgs with robotic arm length 20cm which rotates by 180 degree angle. The robot should be mat-black in color with bearing load capacity of 500gram.This pick and place robot which has rotational has to be delivered within 2 months and the cost should not exceed Rs.10000._
+_Designing a pick and place robot of 15cm in length,10cm in width,20cm in height. The model should be aesthetic and durable and place 6items/objects per minute. It should have a rechargeable battery which can work for 2 hours for single charge and also alert the user when the battery is low.It should work on computer based program which robotic moving parts should follow. The total weight of model should be within 1.5kgs with robotic arm length 20cm which rotates by 180 degree angle. The robot should be mat-black in color with bearing load capacity of 500gram.This pick and place robot which has rotational has to be delivered within 2 months and the cost should not exceed Rs.2000._
 
 
 
