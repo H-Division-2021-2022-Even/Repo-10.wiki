@@ -11,7 +11,7 @@
 
 
 ## ABOUT ENGINEERING EXPLORATION:
-An inquisitive and curious mind is essential to ensure and create new boundaries still remaining under decorative we deal with the project using different components. We learn how to critically examine past design artifacts to inform our current concepts so that we can sensibly differentiate our product.
+An inquisitive and curious mind is essential to ensure and create new boundaries still remaining under decorative, we deal with the project using different components. We learn how to critically examine past design artifacts to inform our current concepts so that we can sensibly differentiate our product.
 We build trust among our team mates, which helps in overall increase of our self-confidence, skills like team-work, working with time-bound and dealing with professional approach.
 
 
