@@ -1,5 +1,5 @@
 # PICK AND PLACE BOT
-1.Need Statement: Some industry is in need of pick and place bot for simple tasks which can replace human workers task and be helpful as certain workforce requires higher mental abilities.
+1.Need Statement: Some industry, supermarket is in need of pick and place bot for simple tasks which can replace human workers task and be helpful as certain workforce requires higher mental abilities.
 
 2.Designers:Ananya, Meghana, Naveenkumar, Prajwal
 
