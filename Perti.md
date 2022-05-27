@@ -1,4 +1,8 @@
+
+## SCARA Arduino based robot
+
 ##    MATERIALS REQUIRED
+
 1.Arduino UNO board
 
 2.Mechanical arm with gripper
