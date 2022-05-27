@@ -1,5 +1,5 @@
 
-## SCARA Arduino based robot
+#  SCARA Arduino based robot
 
 ##    MATERIALS REQUIRED
 
